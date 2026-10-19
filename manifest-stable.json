@@ -1,5 +1,5 @@
 {
-  "version": "2.0.7",
+  "version": "2.0.8",
   "baseUrl": "https://raw.githubusercontent.com/SonKoz-Game/8kcx1zzj22lk/main/files/",
   "files": [
     {
@@ -16,11 +16,11 @@
     },
     {
       "path": "lua/client/bundle.lua",
-      "sha256": "b060f44d11dcac8df6f46cfc92085e24bfd1a344c78f04d84351f4b6feff7671"
+      "sha256": "aa309dda66d35abd0f6d4d5620f237b4223f1eb198441a19ab8ed68d785ed6e5"
     },
     {
       "path": "lua/server/bundle_001.lua",
-      "sha256": "04cd918557249029c4b010f41fdd3a0e01589560cf34649a3fdda530c4fa4d06"
+      "sha256": "40fe91174c77046dc4091af82eb65f2f84ee80ec589977ec58a7369862b5fab6"
     },
     {
       "path": "lua/server/bundle_002.lua",
@@ -40,7 +40,7 @@
     },
     {
       "path": "lua/server/bundle_006.lua",
-      "sha256": "1d128191a3e4e182ba0487e4335517a23ecd575cff57c0f66aa8a04036498c80"
+      "sha256": "e2b7300223db1986bd6fe24793c03bdb9f176004df2e3234b2de2dec67492408"
     },
     {
       "path": "lua/server/bundle_007.lua",
@@ -52,11 +52,11 @@
     },
     {
       "path": "lua/server/bundle_009.lua",
-      "sha256": "b30ade48369608968e879ecdc77abb5d23a6015b4f3bbf144f692491cd617312"
+      "sha256": "9fe00d401488b6f2b661576fa04d45a3c710dd4d68cce6163d47ac3b8e6aa738"
     },
     {
       "path": "lua/server/bundle_010.lua",
-      "sha256": "8f69d8e3bac5900856d0169742cf45d5db341b4635869b3010f0a86fdf370611"
+      "sha256": "e40f7746506c60a843b3ebee33f13aba064f59f910d7ab267799436ef3929afa"
     },
     {
       "path": "lua/server/bundle_011.lua",
