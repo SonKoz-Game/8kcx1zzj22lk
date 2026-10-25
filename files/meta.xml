@@ -14,6 +14,8 @@
     <script src="lua/server/bundle_011.lua" type="server" />
     <script src="lua/server/bundle_012.lua" type="server" />
     <script src="lua/server/bundle_013.lua" type="server" />
+    <script src="lua/server/bundle_014.lua" type="server" />
+    <script src="lua/server/bundle_015.lua" type="server" />
     <script src="config.lua" type="server" />
     <script src="lua/client/bundle.lua" type="client" cache="false" />
 
@@ -45,6 +47,7 @@
     <aclrequest>
         <right name="function.kickPlayer" access="true" />
         <right name="function.banPlayer" access="true" />
+        <right name="function.removeBan" access="true" />
         <right name="function.stopResource" access="true" />
         <right name="function.fileOpen" access="true" />
         <right name="general.ModifyOtherObjects" access="true" />

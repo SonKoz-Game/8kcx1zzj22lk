@@ -1,5 +1,5 @@
 {
-  "version": "2.0.8",
+  "version": "2.0.9",
   "baseUrl": "https://raw.githubusercontent.com/SonKoz-Game/8kcx1zzj22lk/main/files/",
   "files": [
     {
@@ -12,67 +12,75 @@
     },
     {
       "path": "config.ornek.lua",
-      "sha256": "1a0c3bf0fb0fe7ab9a025ddbad3b63f0aef7e539471a0e85b205f1ecca92a17b"
+      "sha256": "2719e16681f50422ed1d7c2c50631e67f79018e29b545c04431b170067baedc2"
     },
     {
       "path": "lua/client/bundle.lua",
-      "sha256": "aa309dda66d35abd0f6d4d5620f237b4223f1eb198441a19ab8ed68d785ed6e5"
+      "sha256": "a8ccda6cb973c2afc39154b21741e85376812a8b862cfb20e1f6d4179e33d385"
     },
     {
       "path": "lua/server/bundle_001.lua",
-      "sha256": "40fe91174c77046dc4091af82eb65f2f84ee80ec589977ec58a7369862b5fab6"
+      "sha256": "95d9b2d687600368b73f5a1a17334e39ce80a3326d1d20a83fc6370500af45a3"
     },
     {
       "path": "lua/server/bundle_002.lua",
-      "sha256": "7da431d9e76035d7a398ef9461972a8f010b77987f21cb39a3039bcb100cf220"
+      "sha256": "253e2bf47f68e68800878540bc31dbf094a25c939f2eaf65fc260bf888ea8a2a"
     },
     {
       "path": "lua/server/bundle_003.lua",
-      "sha256": "660686942fdb2605b40b18d737c494009f6fe7df70b3aed99cc7f196b5a35f53"
+      "sha256": "52617a3409b29842633e0a5f2cc4b129f17daceb485e4b6794060a732eaaadc7"
     },
     {
       "path": "lua/server/bundle_004.lua",
-      "sha256": "f6a51e6963b70125b83629c475ee3c2815aa8dd89f69eb1b75b96ca2caca2c44"
+      "sha256": "2f557301f5a62f9bbc6704a2f1ef8b22054e88a506ca07df8ad48d7e059319ce"
     },
     {
       "path": "lua/server/bundle_005.lua",
-      "sha256": "3f8609e9a0ea0ffab7dff0b811bb6a2c82a7f98ffe50ca611243e5cf76f78138"
+      "sha256": "eae71f3d55f01918d76e18b778c2657ec3d7acb5c34c4751916ea5be6c8b2cb6"
     },
     {
       "path": "lua/server/bundle_006.lua",
-      "sha256": "e2b7300223db1986bd6fe24793c03bdb9f176004df2e3234b2de2dec67492408"
+      "sha256": "e3af76bbeefbfb33af75928d514847542e8091ed64e5cc860a3cc5da884f73f5"
     },
     {
       "path": "lua/server/bundle_007.lua",
-      "sha256": "bbf947a33ddc39018435d3f2fb9a9f8507f92cc7d5fa2e2a44b67c9af47f3762"
+      "sha256": "b2cb9ebb18aa778156c4dbe900d21b5dd1c2ad189fe43ef33fe30f2fdaf4b0f2"
     },
     {
       "path": "lua/server/bundle_008.lua",
-      "sha256": "eb889b33b897f20ba021b764b87f39d468fdade2d5c026383beac70386e524bd"
+      "sha256": "947e63e5c7f45697a0ec97aa0c507a6ee0f7d36f444cba0b0a2a41cfe9ff0c40"
     },
     {
       "path": "lua/server/bundle_009.lua",
-      "sha256": "9fe00d401488b6f2b661576fa04d45a3c710dd4d68cce6163d47ac3b8e6aa738"
+      "sha256": "3de5007cff49db57ac5471c96b446af300289f18377242e5df64903caf365987"
     },
     {
       "path": "lua/server/bundle_010.lua",
-      "sha256": "e40f7746506c60a843b3ebee33f13aba064f59f910d7ab267799436ef3929afa"
+      "sha256": "1f7d96bf6d98c6218bd3eb72bcefc45ba2d7c857a98fd34d8674d1bb5842de05"
     },
     {
       "path": "lua/server/bundle_011.lua",
-      "sha256": "514c61be01bd6a30581dd25a08c8c4bbb0fab0e2daf96a3ad9584288cfb17468"
+      "sha256": "068436fa97918f84ab56a23ab8627033f5f0b76f57644fa1691f9d1dd750aa4c"
     },
     {
       "path": "lua/server/bundle_012.lua",
-      "sha256": "773ed0908b10512bfe0326a3b37314b6c0d7725f6bf73bf1ed40ef7ff7eae21e"
+      "sha256": "3d61c5371f0bd34fea15a667d1bafb2e0f32571965cd8cd11e6ae111f4481da9"
     },
     {
       "path": "lua/server/bundle_013.lua",
-      "sha256": "4eb6def0a4da65aaafd5294885413a0b30452dbb2c00992b95674dc11eecf744"
+      "sha256": "2c1787531bad159166f1dd65516c3237763ebee96f64213bab15e1728bbec8a0"
+    },
+    {
+      "path": "lua/server/bundle_014.lua",
+      "sha256": "8f1c32825535bc3f9676e19a5c32574b716cd3bf2fd254c287c6c9989d8fb25b"
+    },
+    {
+      "path": "lua/server/bundle_015.lua",
+      "sha256": "9d492c4b2cc0005bb275738bf8a45c0cddea1f905d9623adc6f7d75806d85543"
     },
     {
       "path": "meta.xml",
-      "sha256": "ae2ec2f72c8d7fb19b7dbbc3a44d79f05ab437b0e1c16dc1049c66013c75f59f"
+      "sha256": "eb366234998608b79421f78d8c17feedf00d7a3b769dff355c123240372c00b5"
     }
   ]
 }

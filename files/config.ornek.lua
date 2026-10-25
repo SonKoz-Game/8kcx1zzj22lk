@@ -184,6 +184,19 @@ ACAyarlar = {
     -- <script src="..." type="client" /> olarak tanımlayın.
     injectorKorumasi = true,
 
+    -- Hile yazilimi kodunu sunucunuzdaki bir resource'un ICINE sokup
+    -- (loadstring ile) calistiriyor mu?
+    --
+    -- Anti-cheat açılışta her resource'u okur. Hiç loadstring/load kullanmayan
+    -- bir resource'un içinde loadstring ile yüklenmiş kod çalışırsa bu hiledir.
+    -- loadstring kullanan (DGS gibi), derlenmiş (.luac) veya okunamayan
+    -- resource'lara dokunulmaz. Aynı resource'ta 3 farklı oyuncuda görülürse
+    -- meşru sayılır ve o resource denetimden çıkar (yanlış atma olmaz).
+    --   "otomatik" = yakalar ve atar (önerilen)
+    --   "rapor"    = yalnız kayda yazar
+    --   "kapali"   = çalışmaz
+    dinamikKodKorumasi = "otomatik",
+
     -- Oyuncunun GTA klasöründe sahte dosya veya değiştirilmiş oyun
     -- dosyası var mı?
     -- Mod, ENB ve ozel model kullanan normal oyuncularda yanlis tespit
@@ -286,22 +299,47 @@ ACAyarlar = {
     -- ======================================================================
 
     -- Jetpack yasak mı?
-    -- Roleplay sunucusuysanız true bırakın.
-    -- Freeroam / DM sunucusuysanız veya oyunculara jetpack veriyorsanız
-    -- false yapın.
+    -- Sunucunuzun KENDİ script'lerinin verdiği jetpack (admin paneli,
+    -- freeroam menüsü gibi) otomatik serbesttir; bu ayar yalnız hileyle
+    -- açılan jetpack içindir. Çoğu sunucuda true bırakabilirsiniz.
     jetpackYasak = true,
 
     -- Nitro yasak mı?
-    -- Oyunculara nitro satıyor veya veriyorsanız false yapın.
+    -- Sunucunuzun script'lerinin taktığı nitro (tuning/galeri) otomatik
+    -- serbesttir; bu ayar yalnız sunucunun vermediği nitro içindir.
     nitroYasak = true,
 
 
     -- ======================================================================
-    --  3) CEZALAR
-    --
-    --     Bu bölüm sadece izinsiz jetpack kullanımı için geçerlidir.
-    --     Diğer hileler zaten anında cezalandırılır.
+    --  3) CEZALAR VE YANLIŞ BAN KORUMASI
     -- ======================================================================
+
+    -- Kurulumdan sonraki ilk kaç saat BAN yerine KICK atılsın?
+    -- Yeni kurulumda sunucunuza özel bir script yanlış tespit üretirse
+    -- kimse kalıcı ban yemez; siz de kayıtlardan durumu görürsünüz.
+    -- Sunucuyu çökerten bozuk paketler bu sürede de banlanır.
+    -- 0 yazarsanız bu koruma kapanır.
+    ilkKurulumBanKorumasiSaat = 72,
+
+    -- Aynı ban sebebi 10 dakika içinde 2 farklı oyuncuda çıkarsa, 1 saat
+    -- boyunca o sebeple ban yerine kick atılsın mı? (Toplu yanlış bana karşı
+    -- fren. Yetkililere uyarı düşer.) Açık bırakmanız önerilir.
+    banFreni = true,
+
+    -- Ban oyuncunun IP adresine de uygulansın mı?
+    -- Türkiye'de birçok internet hattı (özellikle mobil) aynı IP'yi yüzlerce
+    -- kişiyle paylaşır; IP banı masum oyuncuları da engeller. Ban her zaman
+    -- oyuncunun seri numarasına uygulanır. Önerilen: false
+    banIpDahil = false,
+
+    -- Haksız ban mı oldu? Sunucu konsoluna:
+    --     acbanlar              → anti-cheat'in attığı son banları listeler
+    --     acaf <serial/isim>    → o banı kaldırır
+    --     acdoktor              → kurulumunuzu kontrol eder, ne yapmanız
+    --                             gerektiğini tek tek yazar
+
+    -- Aşağıdaki iki ayar tekrar sayacı (tekrarSayaci) içindir: aynı hileyi
+    -- tekrar tekrar yapan oyuncu süreli yasak alır.
 
     -- Aynı oyuncu kaçıncı seferde süreli yasak yesin?
     tempBanTekrarSayisi = 3,
