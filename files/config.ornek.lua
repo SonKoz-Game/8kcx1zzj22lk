@@ -102,12 +102,37 @@ ACAyarlar = {
     --
     -- Bu koruma bozuk paketi RAPOR ETMEKLE KALMAZ, oyuna girmeden iptal eder
     -- ve silahı olmayan oyuncunun projectile paketini ilk denemede engeller.
-    -- Patlamayı bildiren oyuncu, patlamayı yapan kişi olmak zorunda değildir;
-    -- yalnız silahı yok diye kick verilmez. Hasarlı uçakların doğal patlamaları
-    -- da silah hilesi sayılmaz; bozuk paket, mesafe ve flood kontrolleri sürer.
+    -- Her patlamanın gerçek bir kaynağı olmalıdır: atılmış bir bomba/roket,
+    -- tank atışı, patlayan araç veya sunucu script'i. Kaynağı olmayan patlama
+    -- diğer oyunculara gönderilmeden engellenir; ısrar eden oyuncu atılır.
+    -- Oyuncunun kullanmadığı bir aracı uzaktan patlatması da engellenir.
+    -- Hasarlı uçakların doğal patlamaları hile sayılmaz.
     -- Normal el bombası, roket ve satchel kullanımı etkilenmez. Hunter,
     -- Rhino ve Hydra kullanan oyuncular da etkilenmez.
     patlamaKorumasi = true,
+
+    -- Oyuncu, başkalarını hileyle yakıyor mu?
+    -- Kendini hasarsız yanıyor gösterip çevresini tutuşturan oyuncu
+    -- söndürülür, ısrar ederse atılır. Kaynağı olmayan ateşten yanan
+    -- kurban da söndürülür. Molotof, alev silahı ve yangın scriptleri
+    -- etkilenmez.
+    yakmaKorumasi = true,
+
+    -- Birden fazla oyuncunun mermisi isabet ettiği halde hasar almayan oyuncunun
+    -- canını sunucu kısa süre 4 düşürür. Can kendiliğinden eski değere dönerse
+    -- ölümsüzlük hilesidir. Güvenli bölge scriptleri bu sınamadan geçer.
+    godmodeKorumasi = true,
+
+    -- Uzaktaki aracı römork gibi kendine çekmeyi, uzaktan veya kilitli araca
+    -- binmeyi engeller.
+    aracEtkilesimKorumasi = true,
+
+    -- Yaya hız ve havaya yükselme hilesini sunucudaki konuma göre ölçer,
+    -- oyuncuyu geri alır.
+    yayaHizKorumasi = true,
+
+    -- Uçan otomobil hilesini yakalar. aircars/hovercars açıksa kendiliğinden susar.
+    ucanAracKorumasi = true,
 
     -- Oyuncu, çevresindeki insanları oyundan attırıyor (crash) mu?
     -- Bozuk atış paketi gönderenler yakalanır; oyunun hiç göstermediği

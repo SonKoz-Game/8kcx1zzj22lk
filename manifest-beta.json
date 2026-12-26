@@ -1,86 +1,90 @@
 {
-  "version": "2.0.9",
-  "baseUrl": "https://raw.githubusercontent.com/SonKoz-Game/8kcx1zzj22lk/main/files/",
-  "files": [
-    {
-      "path": "assets/fonts/SF-Regular.otf",
-      "sha256": "1b7b9796494e5b16467460c8b26e9fdca347f0383fbfc92feae0447586b12c15"
-    },
-    {
-      "path": "assets/fonts/SF-Semibold.otf",
-      "sha256": "78e466c8c394bf240fe86292184106eca645a25c8d112d02f2e2c0257ddc53fd"
-    },
-    {
-      "path": "config.ornek.lua",
-      "sha256": "2719e16681f50422ed1d7c2c50631e67f79018e29b545c04431b170067baedc2"
-    },
-    {
-      "path": "lua/client/bundle.lua",
-      "sha256": "a8ccda6cb973c2afc39154b21741e85376812a8b862cfb20e1f6d4179e33d385"
-    },
-    {
-      "path": "lua/server/bundle_001.lua",
-      "sha256": "95d9b2d687600368b73f5a1a17334e39ce80a3326d1d20a83fc6370500af45a3"
-    },
-    {
-      "path": "lua/server/bundle_002.lua",
-      "sha256": "253e2bf47f68e68800878540bc31dbf094a25c939f2eaf65fc260bf888ea8a2a"
-    },
-    {
-      "path": "lua/server/bundle_003.lua",
-      "sha256": "52617a3409b29842633e0a5f2cc4b129f17daceb485e4b6794060a732eaaadc7"
-    },
-    {
-      "path": "lua/server/bundle_004.lua",
-      "sha256": "2f557301f5a62f9bbc6704a2f1ef8b22054e88a506ca07df8ad48d7e059319ce"
-    },
-    {
-      "path": "lua/server/bundle_005.lua",
-      "sha256": "eae71f3d55f01918d76e18b778c2657ec3d7acb5c34c4751916ea5be6c8b2cb6"
-    },
-    {
-      "path": "lua/server/bundle_006.lua",
-      "sha256": "e3af76bbeefbfb33af75928d514847542e8091ed64e5cc860a3cc5da884f73f5"
-    },
-    {
-      "path": "lua/server/bundle_007.lua",
-      "sha256": "b2cb9ebb18aa778156c4dbe900d21b5dd1c2ad189fe43ef33fe30f2fdaf4b0f2"
-    },
-    {
-      "path": "lua/server/bundle_008.lua",
-      "sha256": "947e63e5c7f45697a0ec97aa0c507a6ee0f7d36f444cba0b0a2a41cfe9ff0c40"
-    },
-    {
-      "path": "lua/server/bundle_009.lua",
-      "sha256": "3de5007cff49db57ac5471c96b446af300289f18377242e5df64903caf365987"
-    },
-    {
-      "path": "lua/server/bundle_010.lua",
-      "sha256": "1f7d96bf6d98c6218bd3eb72bcefc45ba2d7c857a98fd34d8674d1bb5842de05"
-    },
-    {
-      "path": "lua/server/bundle_011.lua",
-      "sha256": "068436fa97918f84ab56a23ab8627033f5f0b76f57644fa1691f9d1dd750aa4c"
-    },
-    {
-      "path": "lua/server/bundle_012.lua",
-      "sha256": "3d61c5371f0bd34fea15a667d1bafb2e0f32571965cd8cd11e6ae111f4481da9"
-    },
-    {
-      "path": "lua/server/bundle_013.lua",
-      "sha256": "2c1787531bad159166f1dd65516c3237763ebee96f64213bab15e1728bbec8a0"
-    },
-    {
-      "path": "lua/server/bundle_014.lua",
-      "sha256": "8f1c32825535bc3f9676e19a5c32574b716cd3bf2fd254c287c6c9989d8fb25b"
-    },
-    {
-      "path": "lua/server/bundle_015.lua",
-      "sha256": "9d492c4b2cc0005bb275738bf8a45c0cddea1f905d9623adc6f7d75806d85543"
-    },
-    {
-      "path": "meta.xml",
-      "sha256": "eb366234998608b79421f78d8c17feedf00d7a3b769dff355c123240372c00b5"
-    }
-  ]
+    "version":  "2.2.0",
+    "baseUrl":  "https://raw.githubusercontent.com/SonKoz-Game/8kcx1zzj22lk/main/files/",
+    "files":  [
+                  {
+                      "path":  "assets/fonts/SF-Regular.otf",
+                      "sha256":  "1b7b9796494e5b16467460c8b26e9fdca347f0383fbfc92feae0447586b12c15"
+                  },
+                  {
+                      "path":  "assets/fonts/SF-Semibold.otf",
+                      "sha256":  "78e466c8c394bf240fe86292184106eca645a25c8d112d02f2e2c0257ddc53fd"
+                  },
+                  {
+                      "path":  "config.ornek.lua",
+                      "sha256":  "4a5cd0c9ac449e4ec5762cb450fb02bc4562a1659a0f0cae25274b413bdad079"
+                  },
+                  {
+                      "path":  "lua/client/bundle.lua",
+                      "sha256":  "9e245b43087bfa5f8dfc569b1893cb4fbc3746180e29ad6bd14a2be97f814c1f"
+                  },
+                  {
+                      "path":  "lua/server/bundle_001.lua",
+                      "sha256":  "1334e289a93e59c68d4f03341ea4f76a827d54b04f3353799d5dffd1a7beb0c1"
+                  },
+                  {
+                      "path":  "lua/server/bundle_002.lua",
+                      "sha256":  "6ea426968c77aa9301e7b861d10cf485a0ff6ec000edd13dec6504e1ba97ae98"
+                  },
+                  {
+                      "path":  "lua/server/bundle_003.lua",
+                      "sha256":  "041a838e7482fedd8404482587b2c965c851b7a7f6d446c8b8c2420bd141f95d"
+                  },
+                  {
+                      "path":  "lua/server/bundle_004.lua",
+                      "sha256":  "8c335060ac057a4141ea8f7b46f9c5119b8b810f10359e1474a69fa56d182642"
+                  },
+                  {
+                      "path":  "lua/server/bundle_005.lua",
+                      "sha256":  "a47365c36d53dff8353f54e0407da3e2bbc6adfe9dcc471f263ed04bd082b7e4"
+                  },
+                  {
+                      "path":  "lua/server/bundle_006.lua",
+                      "sha256":  "c75d905f21a4e37c427c867abe9e53b8928f0fc2d829798f1eb02d24f371d2d6"
+                  },
+                  {
+                      "path":  "lua/server/bundle_007.lua",
+                      "sha256":  "a6869010eb42f4f5e995413e1124d13e8ba4e6cc95b5bdefd542ab9d19fb8454"
+                  },
+                  {
+                      "path":  "lua/server/bundle_008.lua",
+                      "sha256":  "a1493491a1c8d8068ccd9f30d483da72dfc192f0b455ba0999f68847694421e8"
+                  },
+                  {
+                      "path":  "lua/server/bundle_009.lua",
+                      "sha256":  "3ad0756e24c5a2bae9b1b18b86b14d092eee9e4dcba05418e0693968126634c4"
+                  },
+                  {
+                      "path":  "lua/server/bundle_010.lua",
+                      "sha256":  "5366a8ea8f7ae4ad317c926db7e72ec22c0a46f02b5635d670b531f80dbd881e"
+                  },
+                  {
+                      "path":  "lua/server/bundle_011.lua",
+                      "sha256":  "b6a80f378231498a5bee0ab4be46a2b9fa59041470463b213b4cd935581ad000"
+                  },
+                  {
+                      "path":  "lua/server/bundle_012.lua",
+                      "sha256":  "d42ea382a87188b1d639d347ffca1f42ed089376dff278b1963d384c58179217"
+                  },
+                  {
+                      "path":  "lua/server/bundle_013.lua",
+                      "sha256":  "5cf430812b8a0a69cc69957129b6cd0a38741b7b00bbc4586c5124c99f3f7112"
+                  },
+                  {
+                      "path":  "lua/server/bundle_014.lua",
+                      "sha256":  "01d1a08b14870332839233f57265f2be0e0e67e9ff6fe4662116029a979af9ed"
+                  },
+                  {
+                      "path":  "lua/server/bundle_015.lua",
+                      "sha256":  "20acdd95997a9b4edbed783704fb8a1d139143e7c2c3fb822d68c09ff2e1d6b2"
+                  },
+                  {
+                      "path":  "lua/server/bundle_016.lua",
+                      "sha256":  "dafadc5e547ac5feba2edbc6d62acba3ddb1be5b95224cbffee55db1a28182c1"
+                  },
+                  {
+                      "path":  "meta.xml",
+                      "sha256":  "daf76354d966345a1707802e62bd862bac98139c35b8d5afb92b91e3686799c6"
+                  }
+              ]
 }
